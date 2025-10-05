@@ -1,0 +1,14 @@
+# Log files
+*.log
+
+# Python cache
+__pycache__/
+
+# IDE and editor files
+.vscode/
+.idea/
+
+# Environment files
+.env
+venv/
+*.env
